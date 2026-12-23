@@ -1,5 +1,7 @@
 # Word Ladder
 
+[![Tests](https://github.com/RaphaeLogico/ShortestPath/actions/workflows/tests.yml/badge.svg)](https://github.com/RaphaeLogico/ShortestPath/actions/workflows/tests.yml)
+
 A C# console app that finds a shortest path between two words by changing one letter at a time, where every step must be a word in the dictionary. For example: `same` → `case` → `cast` → `cost`.
 
 Built as a logic challenge to practise clean layering, dependency injection and unit testing.
@@ -39,3 +41,7 @@ dotnet test
 
 - [Word ladder (Wikipedia)](https://en.wikipedia.org/wiki/Word_ladder)
 - [Word ladder (Bradfield CS)](https://bradfieldcs.com/algos/graphs/word-ladder/)
+
+## License
+
+[MIT](LICENSE)
