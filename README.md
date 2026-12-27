@@ -1,6 +1,6 @@
 # Word Ladder
 
-[![Tests](https://github.com/RaphaeLogico/ShortestPath/actions/workflows/tests.yml/badge.svg)](https://github.com/RaphaeLogico/ShortestPath/actions/workflows/tests.yml)
+[![Tests](https://github.com/raphael-oliveira-io/ShortestPath/actions/workflows/tests.yml/badge.svg)](https://github.com/raphael-oliveira-io/ShortestPath/actions/workflows/tests.yml)
 
 A C# console app that finds a shortest path between two words by changing one letter at a time, where every step must be a word in the dictionary. For example: `same` → `case` → `cast` → `cost`.
 
